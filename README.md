@@ -1,11 +1,10 @@
 # 👋 Hi, I'm Pareekshith Reddy Adla
 
-## Healthcare Data Analyst \| Healthcare AI \| Clinical Data Analytics \| SQL \| Python \| Snowflake \| HL7/FHIR
+### Healthcare Data Analyst | Healthcare AI | Clinical Data Analytics
 
-Building data-driven healthcare solutions through analytics, machine
-learning, and modern data engineering.
+Building healthcare analytics, machine learning, and data engineering solutions that improve patient outcomes and operational efficiency.
 
-------------------------------------------------------------------------
+
 
 ## 👨‍💻 About Me
 
@@ -25,7 +24,7 @@ Learning, Deep Learning, Computer Vision, and Healthcare AI.
 -   💼 Open to Healthcare Data Analytics, Healthcare AI, and Clinical
     Data Science opportunities
 
-------------------------------------------------------------------------
+
 
 ## 🛠️ Technical Skills
 
@@ -73,38 +72,18 @@ Learning, Deep Learning, Computer Vision, and Healthcare AI.
 -   Computer Vision
 -   Deep Learning
 
-------------------------------------------------------------------------
+
 
 # 🚀 Featured Projects
 
-  -----------------------------------------------------------------------
-  Project             Focus Area              Technologies
-  ------------------- ----------------------- ---------------------------
-  🏥 Detecting        Wearable AI             Python, LightGBM
-  Body-Focused                                
-  Repetitive                                  
-  Behaviors from                              
-  Wearable Sensor                             
-  Data                                        
+| Project | Description |
+|----------|-------------|
+| 🏥 **Detecting Body-Focused Repetitive Behaviors from Wearable Sensor Data** | Developed a leakage-safe wearable machine learning pipeline using LightGBM to detect BFRBs from multimodal sensor data. |
+| 📈 **Predicting 30-Day Hospital Readmissions Using Machine Learning** | Built an end-to-end ML pipeline using 100K+ hospital encounters with XGBoost, SHAP, and business impact analysis. |
+| 🧠 **Intracranial Aneurysm Detection Using Deep Learning** | Developed a localization-aware medical imaging pipeline using DICOM data and EfficientNet-B0 for aneurysm detection. |
+| 🌍 **Deep Learning-Based Scene Classification** | Designed and evaluated custom CNNs and transfer learning models for large-scale scene classification. |
 
-  📈 Predicting       Healthcare ML           Python, XGBoost, SHAP
-  30-Day Hospital                             
-  Readmissions Using                          
-  Machine Learning                            
 
-  🧠 Intracranial     Medical Imaging         PyTorch, EfficientNet,
-  Aneurysm Detection                          DICOM
-  Using Deep Learning                         
-
-  🌍 Deep             Computer Vision         CNNs, Transfer Learning
-  Learning-Based                              
-  Scene                                       
-  Classification                              
-  -----------------------------------------------------------------------
-
-> Repository links will be added as each project is published.
-
-------------------------------------------------------------------------
 
 ## 🎓 Education
 
@@ -113,7 +92,7 @@ Maryville University
 
 **Master of Business Administration**
 
-------------------------------------------------------------------------
+
 
 ## 📜 Certifications
 
@@ -123,27 +102,20 @@ Maryville University
 -   Deloitte Data Analytics Consulting
 -   Accenture Data Analytics
 
-------------------------------------------------------------------------
+
 
 ## 📫 Connect With Me
 
 -   📧 adla102reddy@gmail.com
--   💼 LinkedIn: *www.linkedin.com/in/pareekshith-adla-*
+-   💼 LinkedIn: https://www.linkedin.com/in/pareekshith-adla-
 
-------------------------------------------------------------------------
 
 ## 📊 GitHub Stats
 
-After you publish this profile, replace `YOUR_USERNAME` below with
-`pareekshith-adla` if needed.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pareekshith-adla&show_icons=true&theme=default)
 
-``` markdown
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pareekshith-adla&show_icons=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pareekshith-adla&layout=compact&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pareekshith-adla&layout=compact)
-```
-
-------------------------------------------------------------------------
 
 ### Thanks for visiting my profile!
 
